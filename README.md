@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Olá! Eu sou Pedro José!
 
-<!--
-**PedroOliveiira/PedroOliveiira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📸 Foto de Perfil
+![Foto de Perfil](https://github.com/PedroOliveiira/PedroOliveiira/blob/main/f769c065-dfd1-474b-affb-d922839e20ba.jpg)
 
-Here are some ideas to get you started:
+## 🧑‍💻 Nome e Username
+- **Nome:** Pedro José Oliveira e Silva
+- **Username:** PedroOliveiira
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📝 Mini Bio
+Sou estudante do primeiro período, apaixonado por tecnologia e com interesse em seguir carreira na área de cibersegurança. Tenho contato com Python, Java, CSS, JavaScript e Arduino, e estou sempre buscando aprender mais e evoluir como desenvolvedor.
+
+Me interesso por:
+- Cibersegurança
+- Desenvolvimento Backend
+- Projetos com Python
+
+## 📬 Contato Profissional
+- **Email:** pjos@cesar.school
+- **LinkedIn:** http://linkedin.com/in/pedro-jose-oliveira-e-silva-250a54382
+
